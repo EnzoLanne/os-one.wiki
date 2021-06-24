@@ -1,1 +1,1 @@
-Welcome to the os-one wiki!
+Bienvenue sur le Wiki d'os one !
