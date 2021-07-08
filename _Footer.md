@@ -1,4 +1,4 @@
 Contact :<br>
 Twitter: @OSONE_FR
 <br>
-Instagram: osone_community
+Instagram: @osone_community
