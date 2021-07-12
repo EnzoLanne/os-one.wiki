@@ -1,0 +1,1 @@
+Le mot de passe par défaut pour le mode live est la touche "espace" presser une fois.
